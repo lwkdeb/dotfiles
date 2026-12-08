@@ -8,7 +8,29 @@
 local ipc = "noctalia msg"
 local mod = "SUPER"
 local terminal = "kitty"
-local fileManager = "pcmanfm"
+local fileManager = "luciole"
+
+hl.bind("SUPER + U", function ()
+    local game_mode = (hl.get_config("animations.enabled") == false)
+
+    if game_mode then
+        hl.exec_cmd("hyprctl reload")
+        return
+    end
+
+    hl.config({
+        animations = {
+            enabled = false,
+        },
+		
+        decoration = {
+            shadow = { enabled = false },
+            blur = { enabled = false },
+            rounding = 0,
+        }
+    })
+end)
+
 
 hl.bind(mod .. " + Q", hl.dsp.exec_cmd(terminal))
 hl.bind(mod .. " + C", hl.dsp.window.close())

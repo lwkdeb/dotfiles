@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -u
 
-APP_REGEX='^(godot|godot_engine|minecraft.*|org\.prismlauncher.*|com-atlauncher.*)$'
+APP_REGEX='^(godot|godot_engine|minecraft.*|org\.prismlauncher.*)$'
 
 BINDS=(
   'mouse:275|hl.dsp.focus({ workspace = "e-1" })'

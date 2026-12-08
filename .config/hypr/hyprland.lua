@@ -33,6 +33,8 @@ hl.env("HYPRCURSOR_SIZE", "16")
 hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Classic")
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+hl.env("QT_WAYLAND_DISABLE_WINDOWDECORATION", "1")
+hl.env("GTK_THEME", "adw-gtk3-dark")
 --hl.env("QT_STYLE_OVERRIDE", "kvantum")
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "auto")
 -- hl.env("WLR_NO_HARDWARE_CURSORS", "1")
@@ -59,7 +61,7 @@ hl.config({
     },
 
     misc = {
-        disable_hyprland_logo = true,
+        disable_hyprland_logo = false,
         middle_click_paste = false,
         animate_manual_resizes = true,
         animate_mouse_windowdragging = true,
